@@ -127,7 +127,7 @@ OpenChoreo is licensed under the **Apache 2.0 License**, ensuring:
 
 - **Documentation**: Comprehensive guides at [openchoreo.dev](../overview/what-is-openchoreo.mdx)
 - **Community Forum**: GitHub Discussions for questions
-- **Chat**: Real-time help on [CNCF Slack (#openchoreo)](https://cloud-native.slack.com/archives/C0ABYRG1MND)
+- **Chat**: Real-time help on [CNCF Slack (#openriti)](https://cloud-native.slack.com/channels/openriti)
 - **Issues**: Bug reports on [GitHub Issues](https://github.com/openchoreo/openchoreo/issues)
 
 ### How can I contribute to OpenChoreo?
@@ -143,4 +143,4 @@ OpenChoreo is licensed under the **Apache 2.0 License**, ensuring:
 
 - Search our [documentation](../overview/what-is-openchoreo.mdx)
 - Ask in [GitHub Discussions](https://github.com/openchoreo/openchoreo/discussions)
-- Join [CNCF Slack (#openchoreo)](https://cloud-native.slack.com/archives/C0ABYRG1MND)
+- Join [CNCF Slack (#openriti)](https://cloud-native.slack.com/channels/openriti)

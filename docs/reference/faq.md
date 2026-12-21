@@ -87,7 +87,7 @@ OpenRiti uses Environment abstractions that:
 
 ### How does OpenRiti integrate with existing CI/CD pipelines?
 
-OpenRiti supports two approaches:
+OpenRiti supports three approaches:
 
 - **Built-in CI**: Argo Workflows-based pipelines with Dockerfile and buildpack builders, configured by platform engineers and triggered by developers or Git webhooks (auto-build)
 - **External CI**: Use Jenkins, GitHub Actions, or other CI platforms to build images and call the OpenRiti [Workload API](../platform-engineer-guide/workflows/external-ci.mdx) to create deployments

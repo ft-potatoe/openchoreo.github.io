@@ -383,6 +383,6 @@ To make your module visible in the [Ecosystem Catalog](/ecosystem), also add an 
 
 If you have questions or need feedback on your module:
 
-- Join the [CNCF Slack (#openchoreo)](https://slack.cncf.io/) and reach out.
+- Join the [CNCF Slack (#openriti)](https://slack.cncf.io/) and reach out.
 - Open a [GitHub Discussion](https://github.com/openchoreo/openchoreo/discussions) for design questions or architectural feedback.
 - Browse existing modules in the [community-modules repository](https://github.com/openchoreo/community-modules) for reference implementations.

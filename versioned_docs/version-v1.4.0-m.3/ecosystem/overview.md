@@ -30,5 +30,5 @@ The ecosystem is open to contributions. Submit your extension to the appropriate
 
 ### Get Help
 
-- [CNCF Slack (#openchoreo)](https://slack.cncf.io/)
+- [CNCF Slack (#openriti)](https://slack.cncf.io/)
 - [GitHub Discussions](https://github.com/openchoreo/openchoreo/discussions)
